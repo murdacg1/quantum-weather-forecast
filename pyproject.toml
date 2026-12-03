@@ -1,0 +1,53 @@
+[project]
+name = "quantum-weather-forecast"
+version = "0.1.0"
+description = "Hybrid Quantum-Classical weather forecasting with Qiskit and PyTorch"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "matplotlib>=3.9.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "qiskit>=2.0.0",
+    "qiskit-aer>=0.17.0",
+    "qiskit-machine-learning>=0.9.0",
+    "scikit-learn>=1.5.0",
+    "torch>=2.5.0",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.0.0",
+    "pytest>=8.3.0",
+    "ruff>=0.8.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/quantum_weather"]
+
+# Route PyTorch strictly to the lightweight CPU index
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+
+# Ruff configuration (linter + formatter)
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "NPY"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

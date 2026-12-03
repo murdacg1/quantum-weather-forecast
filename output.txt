@@ -1,0 +1,17 @@
+uv run python -m quantum_weather.weather_hybrid
+
+Epoch 01 | Train MSE: 1.8641 | Val MSE: 2.2748
+Epoch 02 | Train MSE: 1.8139 | Val MSE: 2.2127
+Epoch 03 | Train MSE: 1.7753 | Val MSE: 2.1638
+Epoch 04 | Train MSE: 1.7331 | Val MSE: 2.1275
+Epoch 05 | Train MSE: 1.7021 | Val MSE: 2.0839
+Epoch 06 | Train MSE: 1.6715 | Val MSE: 2.0362
+Epoch 07 | Train MSE: 1.6375 | Val MSE: 1.9947
+Epoch 08 | Train MSE: 1.6081 | Val MSE: 1.9544
+Epoch 09 | Train MSE: 1.5813 | Val MSE: 1.9004
+Epoch 10 | Train MSE: 1.5410 | Val MSE: 1.8569
+Epoch 11 | Train MSE: 1.5103 | Val MSE: 1.8186
+Epoch 12 | Train MSE: 1.4826 | Val MSE: 1.7869
+Epoch 13 | Train MSE: 1.4611 | Val MSE: 1.7447
+Epoch 14 | Train MSE: 1.4260 | Val MSE: 1.6928
+Epoch 15 | Train MSE: 1.3914 | Val MSE: 1.6533
