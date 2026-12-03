@@ -18,8 +18,8 @@ test:
 	uv run pytest
 
 weather:
-	uv run python -m quantum_weather.weather_hybrid
+	uv run python -u -m quantum_weather.weather_hybrid
 
 benchmark:
-	uv run python -m quantum_weather.weather_hybrid --source fmi --days 14 --epochs 15
+	uv run python -u -m quantum_weather.weather_hybrid --source fmi --days 14 --epochs 15
 
