@@ -19,3 +19,7 @@ test:
 
 weather:
 	uv run python -m quantum_weather.weather_hybrid
+
+benchmark:
+	uv run python -m quantum_weather.weather_hybrid --source fmi --days 14 --epochs 15
+

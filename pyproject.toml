@@ -5,6 +5,7 @@ description = "Hybrid Quantum-Classical weather forecasting with Qiskit and PyTo
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [
+    "fmiopendata>=0.5.0",
     "matplotlib>=3.9.0",
     "numpy>=1.26.0",
     "pandas>=2.2.0",

@@ -1,0 +1,4 @@
+garmu@thinkpad:~/src/quantum-weather-forecast$ make benchmark
+uv run python -m quantum_weather.weather_hybrid --source fmi --days 14 --epochs 15
+Fetching last 14 days of hourly data from Helsinki Kumpula...
+Classical LSTM+MLP | Params: 1495 | Val RMSE: 2.98 °C | Time: 0.07s
