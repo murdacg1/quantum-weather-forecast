@@ -1,4 +1,4 @@
-i# Quantum Weather Forecast
+# Quantum Weather Forecast
 
 Hybrid quantum-classical weather forecasting experiments built with **Qiskit 2.x**, **PyTorch**, and **Finnish Meteorological Institute (FMI)** open observations.
 
